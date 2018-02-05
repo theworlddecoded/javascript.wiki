@@ -1,0 +1,29 @@
+## 1. synchrone
+```javascript
+var result = database.query("SELECT * FROM very_big_table");
+console.log("We finished the query");
+console.log("Hello World");
+```
+`program will stuck at first line and wait for the query answer`
+
+#### program will print in this order:
+----
+We finished the query
+Hello World
+----
+
+## 2. asynchrone
+```javascript
+database.query("SELECT * FROM very_big_table", function(result)
+{
+    console.log("We finished the query");
+});
+console.log("Hello World");
+```
+`program will print 'Hello World' and execute the query in paralel`
+
+#### program will print in this order:
+----
+Hello World
+We finished the query
+----
