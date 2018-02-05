@@ -1,0 +1,14 @@
+### HTML:
+```html
+<input type="text" onkeyup="build_link(this)" />
+<input type="text" id="generated_url" />
+```
+
+### JAVASCRIPT:
+```javascript
+function build_link(obj)
+{
+    var url_string = obj.value.toLowerCase().replace(/[^a-z0-9]+/g,'-'); 
+    document.getElementById('generated_url').value = url_string; 
+}
+```
