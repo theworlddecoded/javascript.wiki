@@ -10,3 +10,8 @@
 
 #### 09-02-2015
 [generate url based on a title(string) input](https://github.com/theworlddecoded/javascript/wiki/generate-url-based-on-a-title(string)-input)
+
+***
+
+### 11-10-2010
+[function trim](https://github.com/theworlddecoded/javascript/wiki/function-trim)
