@@ -13,5 +13,5 @@
 
 ***
 
-### 11-10-2010
+#### 11-10-2010
 [function trim](https://github.com/theworlddecoded/javascript/wiki/function-trim)
