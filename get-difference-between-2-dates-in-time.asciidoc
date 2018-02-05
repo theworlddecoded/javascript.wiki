@@ -1,0 +1,8 @@
+### "You" must check that the dates provided are correct. The script will process any date , even "31 february"
+```javascript
+var date1 = new Date("1/20/2018");
+var date2 = new Date("1/22/2018");
+var timeDiff = Math.abs(date2.getTime() - date1.getTime());
+var diffDays = Math.ceil(timeDiff / (1000 * 3600 * 24)); 
+alert(diffDays);
+```
