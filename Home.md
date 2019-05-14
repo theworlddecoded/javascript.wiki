@@ -1,3 +1,8 @@
+#### 14-05-2019
+[Print the length of the input or textarea in another input using jquery](https://github.com/theworlddecoded/javascript/wiki/Print-the-length-of-the-input-or-textarea-in-another-input-using-jquery)
+
+*** 
+
 #### 03-10-2017
 [syncrone vs asyncrone](https://github.com/theworlddecoded/javascript/wiki/synchrone-vs-asynchrone)
 
