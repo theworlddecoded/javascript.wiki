@@ -1,24 +1,29 @@
+#### .html file
+```html
+<form data-changed='true'>
+```
+
+#### .js file
 ```javascript
-$(document).ready(function() 
+$(document).ready(function()
 {
-    $('form :input').change(function() 
+    $("form[data-changed='true'] :input").change(function() 
     {
-        $(this).closest('form').addClass('form-dirty');
+        $(this).closest("form[data-changed='true']").addClass('form-dirty');
     });
 
     $(window).bind('beforeunload', function() 
     {
-        if($('form:not(.ignore-changes).form-dirty').length > 0) 
+        if($("form[data-changed='true']:not(.ignore-changes).form-dirty").length > 0) 
         {
             return 'You have unsaved changes, are you sure you want to discard them?';
         }
     });
 
-    $('form').bind('submit',function() 
+    $("form[data-changed='true']").bind('submit',function() 
     {
-        $(this).closest('form').removeClass('form-dirty');
+        $(this).closest("form[data-changed='true']").removeClass('form-dirty');
         return true;
     });
-	
 });
 ```
