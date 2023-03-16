@@ -1,3 +1,8 @@
+#### 16-03-2023
+[Print variable type advanced](https://github.com/theworlddecoded/javascript/wiki/Print-variable-type-advanced)
+
+***
+
 #### 12-12-2020
 [Add Event Listener](https://github.com/theworlddecoded/javascript/wiki/Event-Listener)
 
